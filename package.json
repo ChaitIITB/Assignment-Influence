@@ -1,0 +1,58 @@
+{
+  "name": "linkedin-automation-agent",
+  "version": "1.0.0",
+  "description": "LinkedIn Content Automation Agent with AI-powered content generation and analytics",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd client && npm install",
+    "test": "jest",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "linkedin",
+    "automation",
+    "ai",
+    "content-generation",
+    "social-media",
+    "analytics"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "morgan": "^1.10.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "axios": "^1.5.0",
+    "node-cron": "^3.0.2",
+    "openai": "^4.11.0",
+    "@anthropic-ai/sdk": "^0.60.0",
+    "multer": "^1.4.5-lts.1",
+    "express-rate-limit": "^6.10.0",
+    "joi": "^17.9.2",
+    "moment": "^2.29.4",
+    "lodash": "^4.17.21",
+    "winston": "^3.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.1",
+    "jest": "^29.6.4",
+    "eslint": "^8.48.0",
+    "prettier": "^3.0.3",
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
